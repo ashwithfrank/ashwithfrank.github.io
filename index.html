@@ -10,7 +10,7 @@
   <link rel="canonical" href="https://ashwithfrank.github.io/">
 
   <!-- Colour of the browser toolbar; main.js keeps it in sync with the theme -->
-  <meta name="theme-color" content="#0e0f11">
+  <meta name="theme-color" content="#161619">
   <meta name="color-scheme" content="dark light">
 
   <!-- Open Graph / social sharing -->
@@ -43,10 +43,13 @@
       root.setAttribute('data-theme', theme);
       root.classList.add('js');
       var meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', theme === 'light' ? '#f7f7f5' : '#0e0f11');
+      if (meta) meta.setAttribute('content', theme === 'light' ? '#eef0ea' : '#161619');
     })();
   </script>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Instrument+Sans:wght@400;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>

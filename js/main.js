@@ -43,7 +43,7 @@
   /* ---------- 2. Theme toggle ---------- */
   var themeBtn = doc.getElementById('theme-toggle');
   var themeMeta = doc.querySelector('meta[name="theme-color"]');
-  var THEME_COLORS = { dark: '#0e0f11', light: '#f7f7f5' };
+  var THEME_COLORS = { dark: '#161619', light: '#eef0ea' };
 
   function applyTheme(theme) {
     root.setAttribute('data-theme', theme);
