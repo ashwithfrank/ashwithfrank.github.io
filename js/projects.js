@@ -12,6 +12,31 @@ window.PROJECTS = [
     demo: null
   },
   {
+    id: "pocketbuild",
+    name: "PocketBuild",
+    icon: "code",
+    summary:
+      "Edit and build Flutter apps from an Android phone. Builds run on GitHub Actions in your own account, so the phone needs no Flutter SDK.",
+    tags: ["Flutter", "Dart", "Android", "GitHub Actions"],
+    status: "Working",
+    featured: true,
+    github: "https://github.com/ashwithfrank/pocketbuild",
+    demo: null,
+    links: [{ label: "Website", url: "https://ashwithfrank.github.io/pocketbuild/" }]
+  },
+  {
+    id: "afdrive",
+    name: "AFDrive",
+    icon: "cloud",
+    summary:
+      "A self-hosted personal cloud that turns an old Android phone into a private file server on your Wi-Fi. Login-protected, with safe path handling and streamed uploads and downloads.",
+    tags: ["Python", "Flask", "SQLite", "JavaScript", "Termux"],
+    status: "Working",
+    featured: true,
+    github: "https://github.com/ashwithfrank/AFDrive",
+    demo: null
+  },
+  {
     id: "st_agnes_college",
     name: "St. Agnes College",
     icon: "phone",
@@ -24,15 +49,88 @@ window.PROJECTS = [
     demo: null
   },
   {
-    id: "afdrive",
-    name: "AFDrive",
-    icon: "cloud",
+    id: "pluck",
+    name: "Pluck",
+    icon: "phone",
     summary:
-      "A self-hosted personal cloud that turns an old Android phone into a private file server on your Wi-Fi. Login-protected, with safe path handling and streamed uploads and downloads.",
-    tags: ["Python", "Flask", "SQLite", "JavaScript", "Termux"],
+      "An Android app for yt-dlp that downloads video or audio in the background, with a queue, pause and resume, and a library.",
+    tags: ["Flutter", "Kotlin", "Android", "yt-dlp"],
+    status: "In development",
+    featured: false,
+    github: "https://github.com/ashwithfrank/pluck",
+    demo: null
+  },
+  {
+    id: "ashelf",
+    name: "Ashelf",
+    icon: "book",
+    summary:
+      "A study library for BCA notes and question papers, as an Android app and a website.",
+    tags: ["Flutter", "Dart", "Android", "GitHub Pages"],
+    status: "In development",
+    featured: false,
+    github: "https://github.com/ashwithfrank/ashelf",
+    demo: null
+  },
+  {
+    id: "sikka-streak",
+    name: "Sikka Streak",
+    icon: "grid",
+    summary:
+      "A savings challenge tracker that keeps data on the phone. It never collects or moves money.",
+    tags: ["Flutter", "Dart", "Android"],
+    status: "In development",
+    featured: false,
+    github: "https://github.com/ashwithfrank/sikka_streak",
+    demo: null,
+    links: [{ label: "Website", url: "https://ashwithfrank.github.io/sikka_streak/" }]
+  },
+  {
+    id: "timeline-recap",
+    name: "Timeline Recap",
+    icon: "link",
+    summary:
+      "Turns a Google Maps Timeline export into a short vertical travel animation on satellite imagery, with a distance counter.",
+    tags: ["Python", "Animation"],
     status: "Working",
-    featured: true,
-    github: "https://github.com/ashwithfrank/AFDrive",
+    featured: false,
+    github: "https://github.com/ashwithfrank/timeline-recap",
+    demo: "https://ashwithfrank.github.io/timeline-recap/"
+  },
+  {
+    id: "follow-back-checker",
+    name: "Follow Back Checker",
+    icon: "desktop",
+    summary:
+      "Shows which Instagram accounts you follow that do not follow you back, with no login, password or upload.",
+    tags: ["HTML", "JavaScript"],
+    status: "Working",
+    featured: false,
+    github: "https://github.com/ashwithfrank/follow-back-checker",
+    demo: "https://ashwithfrank.github.io/follow-back-checker/"
+  },
+  {
+    id: "festverse",
+    name: "FestVerse",
+    icon: "desktop",
+    summary:
+      "Remote fest inauguration: an organiser taps a button on a phone and the announcement plays on the projector screen.",
+    tags: ["JavaScript", "HTML/CSS", "Supabase Realtime"],
+    status: "In development",
+    featured: false,
+    github: "https://github.com/ashwithfrank/festverse",
+    demo: null
+  },
+  {
+    id: "price-of-justice",
+    name: "The Price of Justice",
+    icon: "book",
+    summary:
+      "The reading website for my novel. New chapters are published by adding a Markdown file.",
+    tags: ["HTML", "Markdown", "GitHub Actions"],
+    status: "Working",
+    featured: false,
+    github: "https://github.com/ashwithfrank/the-price-of-justice",
     demo: null
   },
   {
